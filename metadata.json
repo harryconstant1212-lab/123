@@ -1,0 +1,6 @@
+{
+  "name": "Harry & Kit Man 婚禮程序",
+  "description": "Harry & Kit Man 婚禮電子程序表及拍照程序幻燈片，支援手機手指左右滑動瀏覽。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
